@@ -100,6 +100,7 @@
                             <div class="text-xs text-slate-500">Activer le bloc de pied de page (signature, mentions et désinscription) sur tous les emails</div>
                         </div>
                         <label class="relative inline-flex items-center cursor-pointer">
+                            <input type="hidden" name="show_footer" value="0">
                             <input type="checkbox" name="show_footer" value="1" x-model="show_footer" class="sr-only peer">
                             <div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-indigo-600"></div>
                         </label>
@@ -113,6 +114,7 @@
                                 <div class="text-xs text-slate-400">Emblème ou bannière affiché en haut du pied de page</div>
                             </div>
                             <label class="flex items-center gap-2 text-xs font-semibold text-slate-600 cursor-pointer">
+                                <input type="hidden" name="show_footer_logo" value="0">
                                 <input type="checkbox" name="show_footer_logo" value="1" x-model="show_footer_logo" class="rounded text-indigo-600 focus:ring-indigo-500">
                                 <span>Activer le logo</span>
                             </label>

@@ -45,8 +45,8 @@ class EmailFooterSettingController extends Controller
             'footer_disclaimer'       => $request->input('footer_disclaimer'),
             'footer_unsubscribe_text' => $request->input('footer_unsubscribe_text'),
             'footer_extra_text'       => $request->input('footer_extra_text'),
-            'show_footer'             => $request->boolean('show_footer', true),
-            'show_footer_logo'        => $request->boolean('show_footer_logo', true),
+            'show_footer'             => $request->boolean('show_footer'),
+            'show_footer_logo'        => $request->boolean('show_footer_logo'),
         ];
 
         EmailHeaderSettings::save($data, null, $request->file('footer_logo'));
