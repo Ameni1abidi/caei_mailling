@@ -127,14 +127,16 @@
                                     {{ $headerSettings['footer_extra_text'] }}
                                 </p>
                             @endif
-                            @if(isset($contact) && $contact)
-                                <p style="margin: 0; padding-top: 8px; border-top: 1px dashed #e2e8f0;">
-                                    <a href="{{ route('contact.unsubscribe', ['email' => $contact->email]) }}"
-                                       style="color: #94a3b8; text-decoration: underline; font-size: 10px;">
-                                        {{ $headerSettings['footer_unsubscribe_text'] ?? 'Se désinscrire de cette liste' }}
-                                    </a>
-                                </p>
-                            @endif
+                        </td>
+                    </tr>
+                    @endif
+                    @if(isset($contact) && $contact)
+                    <tr>
+                        <td style="padding: 12px 24px; text-align: center; color: #94a3b8; font-size: 10px;">
+                            <a href="{{ route('contact.unsubscribe', ['email' => $contact->email]) }}"
+                               style="color: #94a3b8; text-decoration: underline;">
+                                {{ $headerSettings['footer_unsubscribe_text'] ?? 'Se désinscrire de cette liste' }}
+                            </a>
                         </td>
                     </tr>
                     @endif
