@@ -52,8 +52,8 @@ class EmailHeaderSettingController extends Controller
             'email'            => $request->input('email'),
             'site_web'         => $request->input('site_web'),
             'matricule_fiscal' => $request->input('matricule_fiscal'),
-            'show_header'      => $request->boolean('show_header', true),
-            'show_footer_logo' => $request->boolean('show_footer_logo', true),
+            'show_header'      => $request->boolean('show_header'),
+            'show_footer_logo' => $request->boolean('show_footer_logo'),
         ];
 
         EmailHeaderSettings::save($data, $request->file('logo'), $request->file('footer_logo'));
